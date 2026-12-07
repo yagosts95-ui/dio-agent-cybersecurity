@@ -1,4 +1,58 @@
-# 🤖 DIO Agent
+# 🛡️ DIO Agent — Especialização em Cibersegurança & AppSec
+
+> Evolução do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) para atuar como **mentor de cibersegurança**, conduzindo análises de vulnerabilidades com foco em contexto, impacto, probabilidade, severidade e orientação defensiva — sem entregar respostas prontas.
+
+## 🎯 Sobre esta especialização
+
+Este projeto adapta a arquitetura de contexto do DIO Agent (skills, base de conhecimento, persona e instruções em `AGENTS.md`) para transformar o agente em um especialista capaz de:
+
+- Analisar cenários e códigos vulneráveis com visão de **AppSec** e **Segurança Defensiva**;
+- Investigar o contexto antes de sugerir comandos ou correções;
+- Avaliar **impacto, probabilidade e severidade** de forma estruturada;
+- Orientar a mitigação passo a passo, mantendo o foco no aprendizado.
+
+## ⚙️ Como rodar o agente no harness
+
+1. Clone este repositório e acesse a pasta do projeto (onde está o arquivo `AGENTS.md`):
+   ```bash
+   git clone https://github.com/yagosts95-ui/dio-agent-cybersecurity.git
+   cd dio-agent-cybersecurity
+   ```
+2. Abra um terminal **dentro da pasta do projeto** e inicie o seu harness (como o **Hermes**, **Google Antigravity**, **Claude Code**, **Codex** ou **OpenCode**).
+3. Converse naturalmente com o agente descrevendo um código ou cenário de laboratório.
+
+---
+
+<!-- As seções de arquivos criados/alterados, melhoria escolhida e evidências (prints) serão adicionadas aqui conforme o avanço das etapas do desafio. -->
+
+# 🛡️ DIO Agent — Especialização em Cibersegurança & AppSec
+
+> Especialização do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **Cibersegurança e AppSec** (Análise de Vulnerabilidades, Tríade CID e MITRE ATT&CK) rodando via **Hermes**.
+
+## 🎯 Sobre esta especialização
+
+Este projeto adapta a arquitetura de contexto do DIO Agent (skills, base de conhecimento, persona e instruções em `AGENTS.md`) para transformar o agente em um mentor de cibersegurança capaz de:
+
+- Analisar cenários e códigos vulneráveis com visão de **AppSec** e **Segurança Defensiva**;
+- Investigar o contexto antes de sugerir comandos ou correções;
+- Avaliar **impacto, probabilidade e severidade** de forma estruturada (com base na Tríade CID e MITRE ATT&CK);
+- Orientar a mitigação passo a passo, mantendo o foco no aprendizado sem entregar respostas prontas.
+
+## ⚙️ Como rodar o agente no harness
+
+1. Clone este repositório e acesse a pasta do projeto (onde está o arquivo `AGENTS.md`):
+   ```bash
+   git clone https://github.com/yagosts95-ui/dio-agent-cybersecurity.git
+   cd dio-agent-cybersecurity
+   ```
+2. Abra um terminal **dentro da pasta do projeto** e inicie o seu harness (como o **Hermes**, **Google Antigravity**, **Claude Code**, **Codex** ou **OpenCode**).
+3. Converse naturalmente com o agente descrevendo um código ou cenário de laboratório.
+
+---
+
+<!-- As seções de arquivos criados/alterados, melhoria escolhida e evidências (prints) serão adicionadas aqui conforme o avanço das etapas do desafio. -->
+
+# 🤖 DIO Agent (Base Original) (Base Original)
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
 
