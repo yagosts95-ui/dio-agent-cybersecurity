@@ -1,46 +1,5 @@
 # 🛡️ DIO Agent — Especialização em Cibersegurança & AppSec
 
-> Evolução do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) para atuar como **mentor de cibersegurança**, conduzindo análises de vulnerabilidades com foco em contexto, impacto, probabilidade, severidade e orientação defensiva — sem entregar respostas prontas.
-
-## 🎯 Sobre esta especialização
-
-Este projeto adapta a arquitetura de contexto do DIO Agent (skills, base de conhecimento, persona e instruções em `AGENTS.md`) para transformar o agente em um especialista capaz de:
-
-- Analisar cenários e códigos vulneráveis com visão de **AppSec** e **Segurança Defensiva**;
-- Investigar o contexto antes de sugerir comandos ou correções;
-- Avaliar **impacto, probabilidade e severidade** de forma estruturada;
-- Orientar a mitigação passo a passo, mantendo o foco no aprendizado.
-
-## ⚙️ Como rodar o agente no harness
-
-1. Clone este repositório e acesse a pasta do projeto (onde está o arquivo `AGENTS.md`):
-   ```bash
-   git clone https://github.com/yagosts95-ui/dio-agent-cybersecurity.git
-   cd dio-agent-cybersecurity
-   ```
-2. Abra um terminal **dentro da pasta do projeto** e inicie o seu harness (como o **Hermes**, **Google Antigravity**, **Claude Code**, **Codex** ou **OpenCode**).
-3. Converse naturalmente com o agente descrevendo um código ou cenário de laboratório.
-
----
-
-## 📸 Evidências (Prática no Hermes)
-
-### 1. Análise de código vulnerável (`agent/app.py` — SQL Injection / CWE-89)
-O agente identificou a falha, explicou a exploração, mapeou técnicas do **MITRE ATT&CK** (`T1190` → `T1078`) e sugeriu a correção com consulta parametrizada:
-
-![Análise de SQL Injection no Hermes](docs/images/sqli-analysis-hermes.jpg)
-
-### 2. Validação pós-correção (mitigação confirmada)
-Após a troca para consulta parametrizada (`?`), o agente executou uma nova varredura e validou o comportamento **Antes vs. Depois**:
-
-![Validação da mitigação de SQL Injection no Hermes](docs/images/sqli-mitigated-validation.jpg)
-
----
-
-<!-- As seções de arquivos criados/alterados e melhoria escolhida serão adicionadas aqui conforme o avanço das etapas do desafio. -->
-
-# 🛡️ DIO Agent — Especialização em Cibersegurança & AppSec
-
 > Especialização do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **Cibersegurança e AppSec** (Análise de Vulnerabilidades, Tríade CID e MITRE ATT&CK) rodando via **Hermes**.
 
 ## 🎯 Sobre esta especialização
