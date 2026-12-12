@@ -23,7 +23,21 @@ Este projeto adapta a arquitetura de contexto do DIO Agent (skills, base de conh
 
 ---
 
-<!-- As seções de arquivos criados/alterados, melhoria escolhida e evidências (prints) serão adicionadas aqui conforme o avanço das etapas do desafio. -->
+## 📸 Evidências (Prática no Hermes)
+
+### 1. Análise de código vulnerável (`agent/app.py` — SQL Injection / CWE-89)
+O agente identificou a falha, explicou a exploração, mapeou técnicas do **MITRE ATT&CK** (`T1190` → `T1078`) e sugeriu a correção com consulta parametrizada:
+
+![Análise de SQL Injection no Hermes](docs/images/sqli-analysis-hermes.jpg)
+
+### 2. Validação pós-correção (mitigação confirmada)
+Após a troca para consulta parametrizada (`?`), o agente executou uma nova varredura e validou o comportamento **Antes vs. Depois**:
+
+![Validação da mitigação de SQL Injection no Hermes](docs/images/sqli-mitigated-validation.jpg)
+
+---
+
+<!-- As seções de arquivos criados/alterados e melhoria escolhida serão adicionadas aqui conforme o avanço das etapas do desafio. -->
 
 # 🛡️ DIO Agent — Especialização em Cibersegurança & AppSec
 
@@ -50,7 +64,21 @@ Este projeto adapta a arquitetura de contexto do DIO Agent (skills, base de conh
 
 ---
 
-<!-- As seções de arquivos criados/alterados, melhoria escolhida e evidências (prints) serão adicionadas aqui conforme o avanço das etapas do desafio. -->
+## 📸 Evidências (Prática no Hermes)
+
+### 1. Análise de código vulnerável (`agent/app.py` — SQL Injection / CWE-89)
+O agente identificou a falha, explicou a exploração, mapeou técnicas do **MITRE ATT&CK** (`T1190` → `T1078`) e sugeriu a correção com consulta parametrizada:
+
+![Análise de SQL Injection no Hermes](docs/images/sqli-analysis-hermes.jpg)
+
+### 2. Validação pós-correção (mitigação confirmada)
+Após a troca para consulta parametrizada (`?`), o agente executou uma nova varredura e validou o comportamento **Antes vs. Depois**:
+
+![Validação da mitigação de SQL Injection no Hermes](docs/images/sqli-mitigated-validation.jpg)
+
+---
+
+<!-- As seções de arquivos criados/alterados e melhoria escolhida serão adicionadas aqui conforme o avanço das etapas do desafio. -->
 
 # 🤖 DIO Agent (Base Original) (Base Original)
 
