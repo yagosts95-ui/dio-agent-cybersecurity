@@ -54,6 +54,10 @@ Ao receber um cenário aberto, o agente consultou `persona.md`, `security-basics
 
 ![Teste de contexto no Hermes](docs/images/context-questions-ubuntu.jpg)
 
+### 5. Verificação de Credenciais Expostas (Skill Extra `secret-check`)
+Validação da skill autoral `secret-check` identificando segredos *hardcoded* em Python, aplicando o Quadro Resumo de Risco e orientando o uso seguro de variáveis de ambiente (`.env`) e `.gitignore`:
+
+![Teste da skill secret-check no Hermes](docs/images/secret-check-hermes.jpg)
 ---
 
 ## 📂 Arquivos criados e alterados
