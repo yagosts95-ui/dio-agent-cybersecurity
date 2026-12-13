@@ -41,6 +41,7 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 O agente possui habilidades de segurança defensiva:
 
 - `vulnerability-analysis` (`skills/vulnerability-analysis/SKILL.md`)
+- `secret-check` (`skills/secret-check/SKILL.md`)
 
 Use essa skill quando o usuário perguntar ou pedir ajuda sobre:
 

@@ -58,12 +58,12 @@ Ao receber um cenário aberto, o agente consultou `persona.md`, `security-basics
 
 ## 📂 Arquivos criados e alterados
 
-- `skills/vulnerability-analysis/SKILL.md` e `skills/vulnerability-analysis/README.MD` — skill de análise defensiva de vulnerabilidades (fluxo em 5 etapas: cenário, conceito com CWE/OWASP/MITRE ATT&CK, risco, refatoração segura e prevenção);
+- `skills/vulnerability-analysis/` — skill de análise defensiva de vulnerabilidades (fluxo em 5 etapas: cenário, conceito, análise de risco com quadro resumo, melhoria segura e prevenção);
+- `skills/secret-check/` — skill complementar para identificar credenciais expostas (*hardcoded*) no código e orientar o uso seguro de variáveis de ambiente (`.env`) e `.gitignore`;
 - `agent/knowledge/security-basics.md` — base de conhecimento com conceitos de vulnerabilidade, ameaça, risco, Tríade CID e boas práticas;
 - `agent/persona.md` — adição da seção **Especialização em Segurança** e regras de resposta;
-- `AGENTS.md` — inclusão da seção **Security Skills** referenciando `vulnerability-analysis`;
+- `AGENTS.md` — inclusão da seção **Security Skills** referenciando `vulnerability-analysis` e `secret-check`;
 - `agent/app.py` — laboratório prático de SQL Injection (CWE-89) mitigado com consulta parametrizada.
-
 ---
 
 ## ✨ Melhoria Própria Implementada
