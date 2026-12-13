@@ -49,6 +49,11 @@ Registro da construção dos arquivos que ensinam o agente a atuar como mentor d
 ![Especialização em Segurança no persona.md](docs/images/persona-security-specialization.jpg)
 ![Security Skills no AGENTS.md](docs/images/agents-security-skills.jpg)
 
+### 4. Teste de Contexto (Servidor Ubuntu exposto na internet)
+Ao receber um cenário aberto, o agente consultou `persona.md`, `security-basics.md` e `SKILL.md` e **perguntou o contexto e a autorização antes de sugerir qualquer comando**:
+
+![Teste de contexto no Hermes](docs/images/context-questions-ubuntu.jpg)
+
 ---
 
 ## 📂 Arquivos criados e alterados
