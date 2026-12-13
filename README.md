@@ -66,9 +66,14 @@ Ao receber um cenário aberto, o agente consultou `persona.md`, `security-basics
 
 ---
 
-<!-- As seções de melhoria escolhida e evidência do teste de contexto serão adicionadas após os passos finais. -->
+## ✨ Melhoria Própria Implementada
 
-# 🤖 DIO Agent (Base Original) (Base Original)
+Para deixar a saída das análises mais clara e padronizada, incluí um **Quadro Resumo de Risco** ao final da etapa de análise de risco na skill `skills/vulnerability-analysis/SKILL.md`:
+
+- **O que foi adicionado:** Uma tabela simples com 3 critérios (**Probabilidade**, **Impacto** e **Severidade Geral**) e uma justificativa curta para cada um.
+- **Motivo:** Conectar na prática o conceito de risco da base `agent/knowledge/security-basics.md` (Probabilidade + Impacto) com o diagnóstico entregue ao estudante.
+
+# 🤖 DIO Agent (Base Original)
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
 
