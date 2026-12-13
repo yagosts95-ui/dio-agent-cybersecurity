@@ -35,6 +35,20 @@ Após a troca para consulta parametrizada (`?`), o agente executou uma nova varr
 
 ![Validação da mitigação de SQL Injection no Hermes](docs/images/sqli-mitigated-validation.jpg)
 
+### 3. Estruturação da Especialização (Skill, Conhecimento, Persona e AGENTS.md)
+Registro da construção dos arquivos que ensinam o agente a atuar como mentor de cibersegurança:
+
+- **Skill `vulnerability-analysis` (`README.MD` e `SKILL.md`):**
+![README da skill vulnerability-analysis](docs/images/skill-vulnerability-analysis-readme.jpg)
+![SKILL.md da skill vulnerability-analysis](docs/images/skill-vulnerability-analysis-skill.jpg)
+
+- **Base de conhecimento (`agent/knowledge/security-basics.md`):**
+![Base de conhecimento security-basics.md](docs/images/knowledge-security-basics.jpg)
+
+- **Persona e registro de skills (`agent/persona.md` e `AGENTS.md`):**
+![Especialização em Segurança no persona.md](docs/images/persona-security-specialization.jpg)
+![Security Skills no AGENTS.md](docs/images/agents-security-skills.jpg)
+
 ---
 
 ## 📂 Arquivos criados e alterados
