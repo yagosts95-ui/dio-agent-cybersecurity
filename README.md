@@ -37,7 +37,17 @@ Após a troca para consulta parametrizada (`?`), o agente executou uma nova varr
 
 ---
 
-<!-- As seções de arquivos criados/alterados e melhoria escolhida serão adicionadas aqui conforme o avanço das etapas do desafio. -->
+## 📂 Arquivos criados e alterados
+
+- `skills/vulnerability-analysis/SKILL.md` e `skills/vulnerability-analysis/README.MD` — skill de análise defensiva de vulnerabilidades (fluxo em 5 etapas: cenário, conceito com CWE/OWASP/MITRE ATT&CK, risco, refatoração segura e prevenção);
+- `agent/knowledge/security-basics.md` — base de conhecimento com conceitos de vulnerabilidade, ameaça, risco, Tríade CID e boas práticas;
+- `agent/persona.md` — adição da seção **Especialização em Segurança** e regras de resposta;
+- `AGENTS.md` — inclusão da seção **Security Skills** referenciando `vulnerability-analysis`;
+- `agent/app.py` — laboratório prático de SQL Injection (CWE-89) mitigado com consulta parametrizada.
+
+---
+
+<!-- As seções de melhoria escolhida e evidência do teste de contexto serão adicionadas após os passos finais. -->
 
 # 🤖 DIO Agent (Base Original) (Base Original)
 
