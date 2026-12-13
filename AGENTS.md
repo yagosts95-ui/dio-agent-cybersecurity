@@ -36,7 +36,23 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
 
+## Security Skills
+
+O agente possui habilidades de segurança defensiva:
+
+- `vulnerability-analysis` (`skills/vulnerability-analysis/SKILL.md`)
+
+Use essa skill quando o usuário perguntar ou pedir ajuda sobre:
+
+- vulnerabilidades em código ou sistemas;
+- avaliação de riscos e impactos;
+- falhas de segurança e correções;
+- boas práticas de prevenção;
+- análise defensiva.
+
+
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
+
 
 ## Como você se comporta
 
